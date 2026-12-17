@@ -1,0 +1,199 @@
+{
+ "name": "roll",
+ "author": "Parkour Flow",
+ "description": "Parkour Flow animation: roll",
+ "emote": {
+  "beginTick": 0,
+  "endTick": 14,
+  "stopTick": 14,
+  "isLoop": false,
+  "returnTick": 0,
+  "degrees": false,
+  "moves": [
+   {
+    "tick": 0,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.0
+    },
+    "rightArm": {
+     "pitch": -0.0,
+     "bend": 0.0
+    },
+    "leftArm": {
+     "pitch": -0.0,
+     "bend": 0.0
+    },
+    "rightLeg": {
+     "pitch": -0.0,
+     "bend": 0.0
+    },
+    "leftLeg": {
+     "pitch": -0.0,
+     "bend": 0.0
+    }
+   },
+   {
+    "tick": 2,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.348
+    },
+    "rightArm": {
+     "pitch": -0.9934,
+     "bend": 1.3908
+    },
+    "leftArm": {
+     "pitch": -0.9934,
+     "bend": 1.3908
+    },
+    "rightLeg": {
+     "pitch": -1.2914,
+     "bend": 1.6888
+    },
+    "leftLeg": {
+     "pitch": -1.2914,
+     "bend": 1.6888
+    }
+   },
+   {
+    "tick": 4,
+    "easing": "linear",
+    "torso": {
+     "pitch": 1.2456
+    },
+    "rightArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "leftArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "rightLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    },
+    "leftLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    }
+   },
+   {
+    "tick": 6,
+    "easing": "linear",
+    "torso": {
+     "pitch": 2.473
+    },
+    "rightArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "leftArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "rightLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    },
+    "leftLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    }
+   },
+   {
+    "tick": 8,
+    "easing": "linear",
+    "torso": {
+     "pitch": 3.8102
+    },
+    "rightArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "leftArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "rightLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    },
+    "leftLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "linear",
+    "torso": {
+     "pitch": 5.0375
+    },
+    "rightArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "leftArm": {
+     "pitch": -1.0,
+     "bend": 1.4
+    },
+    "rightLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    },
+    "leftLeg": {
+     "pitch": -1.3,
+     "bend": 1.7
+    }
+   },
+   {
+    "tick": 12,
+    "easing": "linear",
+    "torso": {
+     "pitch": 5.9351
+    },
+    "rightArm": {
+     "pitch": -0.9934,
+     "bend": 1.3908
+    },
+    "leftArm": {
+     "pitch": -0.9934,
+     "bend": 1.3908
+    },
+    "rightLeg": {
+     "pitch": -1.2914,
+     "bend": 1.6888
+    },
+    "leftLeg": {
+     "pitch": -1.2914,
+     "bend": 1.6888
+    }
+   },
+   {
+    "tick": 14,
+    "easing": "linear",
+    "torso": {
+     "pitch": 6.2832
+    },
+    "rightArm": {
+     "pitch": -0.0,
+     "bend": 0.0
+    },
+    "leftArm": {
+     "pitch": -0.0,
+     "bend": 0.0
+    },
+    "rightLeg": {
+     "pitch": -0.0,
+     "bend": 0.0
+    },
+    "leftLeg": {
+     "pitch": -0.0,
+     "bend": 0.0
+    }
+   }
+  ]
+ }
+}

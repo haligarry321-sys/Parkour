@@ -1,0 +1,162 @@
+{
+ "name": "vault",
+ "author": "Parkour Flow",
+ "description": "Parkour Flow animation: vault",
+ "emote": {
+  "beginTick": 0,
+  "endTick": 12,
+  "stopTick": 16,
+  "isLoop": false,
+  "returnTick": 0,
+  "degrees": false,
+  "moves": [
+   {
+    "tick": 0,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.15
+    },
+    "rightArm": {
+     "pitch": -1.2,
+     "bend": 0.2
+    },
+    "leftArm": {
+     "pitch": 0.2
+    },
+    "rightLeg": {
+     "pitch": -0.5,
+     "bend": 0.5
+    },
+    "leftLeg": {
+     "pitch": 0.3
+    }
+   },
+   {
+    "tick": 2,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.3357
+    },
+    "rightArm": {
+     "pitch": -0.8991,
+     "bend": 0.2
+    },
+    "leftArm": {
+     "pitch": 0.0119
+    },
+    "rightLeg": {
+     "pitch": -0.7633,
+     "bend": 0.7633
+    },
+    "leftLeg": {
+     "pitch": 0.5257
+    }
+   },
+   {
+    "tick": 4,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.5474
+    },
+    "rightArm": {
+     "pitch": -0.4593,
+     "bend": 0.2
+    },
+    "leftArm": {
+     "pitch": -0.263
+    },
+    "rightLeg": {
+     "pitch": -1.1481,
+     "bend": 1.1481
+    },
+    "leftLeg": {
+     "pitch": 0.8556
+    }
+   },
+   {
+    "tick": 6,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.3926
+    },
+    "rightArm": {
+     "pitch": -0.2185,
+     "bend": 0.2
+    },
+    "leftArm": {
+     "pitch": -0.2778
+    },
+    "rightLeg": {
+     "pitch": -0.9667,
+     "bend": 1.1111
+    },
+    "leftLeg": {
+     "pitch": 0.7185
+    }
+   },
+   {
+    "tick": 8,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1602
+    },
+    "rightArm": {
+     "pitch": 0.276,
+     "bend": 0.2
+    },
+    "leftArm": {
+     "pitch": -0.1749
+    },
+    "rightLeg": {
+     "pitch": -0.3309,
+     "bend": 0.6996
+    },
+    "leftLeg": {
+     "pitch": 0.224
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.0874
+    },
+    "rightArm": {
+     "pitch": 0.1332,
+     "bend": 0.2
+    },
+    "leftArm": {
+     "pitch": -0.0566
+    },
+    "rightLeg": {
+     "pitch": -0.1749,
+     "bend": 0.2263
+    },
+    "leftLeg": {
+     "pitch": 0.1166
+    }
+   },
+   {
+    "tick": 12,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.0
+    },
+    "rightArm": {
+     "pitch": -0.1,
+     "bend": 0.2
+    },
+    "leftArm": {
+     "pitch": 0.0
+    },
+    "rightLeg": {
+     "pitch": 0.0,
+     "bend": 0.0
+    },
+    "leftLeg": {
+     "pitch": 0.0
+    }
+   }
+  ]
+ }
+}

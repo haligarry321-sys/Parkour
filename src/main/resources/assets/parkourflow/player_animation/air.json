@@ -1,0 +1,268 @@
+{
+ "name": "air",
+ "author": "Parkour Flow",
+ "description": "Parkour Flow animation: air",
+ "emote": {
+  "beginTick": 0,
+  "endTick": 20,
+  "stopTick": 20,
+  "isLoop": true,
+  "returnTick": 0,
+  "degrees": false,
+  "moves": [
+   {
+    "tick": 0,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.2,
+     "roll": 1.1
+    },
+    "leftArm": {
+     "pitch": -1.2,
+     "roll": -1.1
+    },
+    "rightLeg": {
+     "pitch": -0.6,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.3,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 2,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.0237,
+     "roll": 1.0618
+    },
+    "leftArm": {
+     "pitch": -1.3763,
+     "roll": -1.0618
+    },
+    "rightLeg": {
+     "pitch": -0.4237,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.1237,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 4,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -0.9147,
+     "roll": 0.9618
+    },
+    "leftArm": {
+     "pitch": -1.4853,
+     "roll": -0.9618
+    },
+    "rightLeg": {
+     "pitch": -0.3147,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.0147,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 6,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -0.9147,
+     "roll": 0.8382
+    },
+    "leftArm": {
+     "pitch": -1.4853,
+     "roll": -0.8382
+    },
+    "rightLeg": {
+     "pitch": -0.3147,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.0147,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 8,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.0237,
+     "roll": 0.7382
+    },
+    "leftArm": {
+     "pitch": -1.3763,
+     "roll": -0.7382
+    },
+    "rightLeg": {
+     "pitch": -0.4237,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.1237,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 10,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.2,
+     "roll": 0.7
+    },
+    "leftArm": {
+     "pitch": -1.2,
+     "roll": -0.7
+    },
+    "rightLeg": {
+     "pitch": -0.6,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.3,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 12,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.3763,
+     "roll": 0.7382
+    },
+    "leftArm": {
+     "pitch": -1.0237,
+     "roll": -0.7382
+    },
+    "rightLeg": {
+     "pitch": -0.7763,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.4763,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 14,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.4853,
+     "roll": 0.8382
+    },
+    "leftArm": {
+     "pitch": -0.9147,
+     "roll": -0.8382
+    },
+    "rightLeg": {
+     "pitch": -0.8853,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.5853,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 16,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.4853,
+     "roll": 0.9618
+    },
+    "leftArm": {
+     "pitch": -0.9147,
+     "roll": -0.9618
+    },
+    "rightLeg": {
+     "pitch": -0.8853,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.5853,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 18,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.3763,
+     "roll": 1.0618
+    },
+    "leftArm": {
+     "pitch": -1.0237,
+     "roll": -1.0618
+    },
+    "rightLeg": {
+     "pitch": -0.7763,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.4763,
+     "bend": 0.5
+    }
+   },
+   {
+    "tick": 20,
+    "easing": "linear",
+    "torso": {
+     "pitch": 0.1
+    },
+    "rightArm": {
+     "pitch": -1.2,
+     "roll": 1.1
+    },
+    "leftArm": {
+     "pitch": -1.2,
+     "roll": -1.1
+    },
+    "rightLeg": {
+     "pitch": -0.6,
+     "bend": 0.9
+    },
+    "leftLeg": {
+     "pitch": 0.3,
+     "bend": 0.5
+    }
+   }
+  ]
+ }
+}
